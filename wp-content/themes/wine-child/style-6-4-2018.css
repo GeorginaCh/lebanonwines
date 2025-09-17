@@ -1,0 +1,276 @@
+@charset 'utf-8';
+
+/*
+ Theme Name:   Wine Child
+ Theme URI:    http://wine.themerex.net/
+ Version:      1.0
+ Author:       ThemeREX
+ Author URI:   http://themerex.net
+ Template:     wine
+ Description:  Wine is an up-to-date flat WordPress Template with modern metro layout for Blog, Magazine, Review site, Art Portfolio & so on. 
+Wine has clean modern design, big functional options and it is very easy to modify & expand. 
+We are confident that you will be more than pleased by your purchase!
+*/
+
+@import url("../wine/style.css");
+
+/* =Theme customization starts here
+-------------------------------------------------------------- */
+
+body {
+    color: #333333;
+}
+
+.menuStyleFixed #header.fixedTopMenuShow .menuFixedWrap {
+    background-color: #831a21;
+}
+
+.home .sliderHeader {
+    margin-bottom: 0px;
+    padding-bottom: 0px
+}
+
+.home .uvl-summary-parrallax .mainWrap {
+    min-height: 359.25px;
+}
+
+.post-password-required .post-password-form input[type="submit"]:hover,
+.sc_button.sc_button_skin_dark.sc_button_style_bg:hover,
+.sc_button.sc_button_skin_global.sc_button_style_bg {
+    border: 2px solid #831a21 !important;
+}
+
+.buttonScrollUp {
+    background-color: #831a21;
+}
+
+.buttonScrollUp:after {
+    background-color: #831a21;
+    border-color: #831a21;
+}
+
+.out-of-stock {
+    display: none;
+}
+
+.woocommerce #respond input#submit,
+.woocommerce ul.products li.product a.button {
+    letter-spacing: 0.1em;
+    font-weight: 500!important;
+}
+
+.woocommerce #respond input#submit:hover {
+    color: white;
+}
+
+.term-thumbnail {
+    float: left;
+    margin-right: 25px;
+}
+
+.woocommerce-Tabs-panel--description {
+    display: block !important;
+}
+
+.related {
+    clear: both;
+}
+
+body:not(.archive) .content,
+body:not(.single) .content,
+body:not(.parent-wine-style) .content ,
+body:not(.archive) .wrapContent,
+body:not(.single) .wrapContent,
+body:not(.parent-wine-style) .wrapContent{
+    background: #ffffff;
+}
+/*
+body.single .content,
+body.archive .content,
+body.parent-wine-style .content {
+    background: #f8f6ee;
+}
+*/
+
+.widgetWrap ul>li a {
+    color: black !important;
+}
+
+.widgetWrap ul>li a:hover {
+    color: #831a21 !important;
+}
+
+#sc_columns_wine-regions-w .sc_section {
+    margin-bottom: 30px !important;
+}
+
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link {
+    display: block;
+    background: white;
+    border: 2px solid transparent;
+    padding: 5px;
+}
+
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link:hover {
+    border: 2px solid #831a21;
+}
+
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link img {
+    margin: 0 auto;
+}
+
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link img:hover {
+    border: 0;
+}
+
+.woocommerce ul.products li.product:hover a.woocommerce-LoopProduct-link img {
+    border: 2px solid rgba(0, 0, 0, 0);
+}
+
+.woocommerce ul.products li.product h3 {
+    padding: 10px;
+    text-align: center;
+}
+
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link img {
+    max-height: 195px;
+}
+
+.woocommerce ul.products li.product:hover a.woocommerce-LoopProduct-link img {
+    border: 0px solid rgba(0, 0, 0, 0) !important;
+}
+
+.woocommerce #respond input#submit,
+.woocommerce ul.products li.product a.button {
+    display: block;
+    text-align: center;
+}
+
+.vc_tta-accordion .vc_tta-panel-heading {
+    border: 0;
+}
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel .vc_tta-panel-heading,
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel .vc_tta-panel-body {
+    border: 0 !important;
+    background-color: #f8f6ee !important;    border: 0 !important;
+    background-color: #f8f6ee !important;
+    border-bottom: 1px solid #f8f6ee;
+}
+ 
+
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel .vc_tta-panel-heading h4 {
+    font-size: 24px;
+    color: #831a21;
+}
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel.vc_active .vc_tta-panel-title>a,
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel.vc_active .vc_tta-panel-heading h4 a,
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel.vc_active .vc_tta-panel-heading h4 i:before,
+.vc_tta-color-grey.vc_tta-style-classic .vc_tta-panel.vc_active .vc_tta-panel-heading h4 i:after {
+    color: #831a21 !important;
+    border-color: #831a21 !important;
+}
+
+wpb_single_image .vc_figure { 
+  height: 700px;
+  overflow: hidden;
+}
+.sc_section .woocommerce ul.products li.product a img{margin: 0 auto 30px auto!important;}
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link{    min-height: 240px;}
+
+.event-slider-w{
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.current-menu-item a::before{
+    left: 20px !important;
+    right: 20px !important;
+    opacity: 1 !important;
+}
+
+#ch{
+    border: 0;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    white-space: nowrap;
+}
+
+.sliderHeader.slider_engine_revo .tp-bullets.simplebullets.round .bullet.selected,
+.sliderHeader.slider_engine_revo .tp-bannertimer{
+    background-color: #831a21 !important;
+}
+
+.sliderHeader.slider_engine_revo .tp-bannertimer{
+    height: 3px !important;
+}
+
+.page-wine-region .member-email
+{ 
+  text-decoration: underline;
+}
+
+.page-media-room .vc_pageable-slide-wrapper{
+    display: flex !important;
+    flex-wrap: wrap !important;
+}
+
+.page-media-room .vc_pageable-slide-wrapper .vc_col-sm-3{
+    display: flex;
+    flex-direction: column;
+}
+
+.page-media-room .vc_pageable-slide-wrapper .vc_grid-item-mini{
+    background: #f9f9f9;
+    height: 100%;
+    padding-bottom: 30px !important;
+}
+
+.page-media-room #media-room-w{
+    max-width: 1230px;
+    margin: 0 auto;
+}
+
+.page-media-room .vc_col-sm-12.vc_gitem-col.vc_gitem-col-align-left,
+.page-media-room .vc_gitem-zone.vc_gitem-zone-c{
+    position: static;
+}
+
+.page-media-room .vc_btn3-container.vc_btn3-center{
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translate(-50%,0);
+    -webkit-transform: translate(-50%,0);
+    -moz-transform: translate(-50%,0);
+    -ms-transform: translate(-50%,0);
+    -o-transform: translate(-50%,0);
+}
+
+.page-wine-style .sc_title.sc_title_center{
+    font-size: 30px;
+    letter-spacing: 0px;
+    text-transform: capitalize;
+    font-style: normal;
+    font-weight: 500; 
+    line-height: 30px;
+    margin-bottom: 25px !important;
+    text-align: center;
+}
+
+.tp-caption.title1, .title1{font-family:'lato'}
+
+.page-media-room .vc_grid .vc_grid-item{
+    display: inline-flex;
+    margin-bottom: 30px;
+}
+
+.single.single-post .wrapContent{
+    padding-top: 0;
+}
